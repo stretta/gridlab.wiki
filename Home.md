@@ -3,6 +3,7 @@ Welcome to the gridlab wiki!
 Grid Devices Roadmap
 * Press Cafe
 * Probability Drum Machine
+* Life Drum Machine
 
 Arc Devices Roadmap
 * Micro Micro Looper - a one voice arc looper device based on tml (inst & effect versions)
