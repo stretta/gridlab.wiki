@@ -1,5 +1,3 @@
-Welcome to the gridlab wiki!
-
 Grid Devices Roadmap
 * Press Cafe
 * Probability Drum Machine
