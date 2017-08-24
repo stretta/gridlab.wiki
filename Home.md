@@ -9,6 +9,6 @@ Arc Devices Roadmap
 * Aleatoric Gradients - rotating gradients generate notes and triggers
 
 Arc and Grid Roadmap
-* Bartok - grid recalls grids and patterns, arc articulates patterns
-* 808/909 - drum machine emulation - voice in focus projects parameters to arc encoders
+* Bartok - grid recalls notes/chords and patterns, arc provides articulation
+* 808/909 - drum machine emulation - voice in focus projects parameters to arc encoders (need to obtain an 808/909 to emulate)
 * Plane
