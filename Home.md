@@ -1,3 +1,10 @@
+Devices that are useable without a monome device
+* Arclab Electric Dharma Wheels-S
+* Arclab Electric Dharma Wheels-FM
+* Arclab Quad LFO
+* Gridlab Sequencer 16P
+* Gridlab Chords-S
+
 Grid Devices Roadmap
 * Press Cafe
 * Probability Drum Machine
