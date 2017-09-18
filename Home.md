@@ -11,8 +11,6 @@ Grid Devices Roadmap
 * Life Drum Machine
 
 Arc Devices Roadmap
-* Micro Micro Looper - a one voice arc looper device based on tml (inst & effect versions)
-* Micro Grainstorm - a one-voice granular arc device based on Beap's granular oscillator (inst & effect versions)
 * Aleatoric Gradients - rotating gradients generate notes and triggers
 
 Arc and Grid Roadmap
