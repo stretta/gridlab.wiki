@@ -1,4 +1,5 @@
 **Gridlab Connect**
+***
 Gridlab Connect devices are designed for ensemble collaboration, generally sharing 'notepool' data over UDP. Gridlab UDP Connect sets up the network configuration and is a prerequisite for any collaboration. Once the network is set up, additional devices can be used to manipulate notepool data in real time. Connect MIDI allows a MIDI controller (or MIDI clip from Live) to control the notepool. Gridlab Connect Grid allows the Grid to edit the current notepool from the Grid interface. 
 
 Other devices like Gridlab Connect Fourths, Gridlab Connect Press Cafe and Gridlab Sequencer 16P receive notepool data, but are generally usable without other Gridlab devices. 
