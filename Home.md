@@ -20,6 +20,11 @@ Gridlab Connect UDP, Gridlab Connect Grid and Gridlab Connect MIDI can safely be
 * Gridlab Sequencer 16P
 * Gridlab Chords-S
 
+**Devices that are not multi-instance compatible**
+* Gridlab StepFilter
+* Gridlab Alfred
+
+
 ### Future Development
 ***
 
@@ -32,5 +37,5 @@ Arc Devices Roadmap
 Arc and Grid Roadmap
 * Bartok - grid recalls notes/chords and patterns, arc provides articulation
 * 808/909 - drum machine emulation - voice in focus projects parameters to arc encoders (need to obtain an 808/909 to emulate)
-* Plane-V
-* Architecture
+* Plane-V Sequencer
+* Architecture Sequencer
